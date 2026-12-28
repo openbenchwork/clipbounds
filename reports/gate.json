@@ -1,0 +1,154 @@
+{
+  "all_success_passed": true,
+  "criteria": [
+    {
+      "description": "Execute at least 180 real NumPy/PyTorch clip/clamp calls over valid/invalid bounds with independent oracle",
+      "id": "S1",
+      "observed": {
+        "calls": {
+          "errors": 0,
+          "executed": 328,
+          "total": 328
+        },
+        "oracle": {
+          "agreements": 328,
+          "checks": 328
+        }
+      },
+      "passed": true,
+      "threshold": "calls.executed >= 180 and calls.errors == 0 and oracle.agreements >= 180"
+    },
+    {
+      "description": "Reproduce at least 60 silent inverted/NaN-bound calls that collapse outputs to a constant/upper bound instead of erroring",
+      "id": "S2",
+      "observed": {
+        "findings": {
+          "collapsed_cases": 152,
+          "equal_bound_cases": 40,
+          "incompatible_dtype_cases": 0,
+          "inverted_bound_cases": 72,
+          "nan_bound_cases": 64,
+          "nonfinite_bound_cases": 64,
+          "out_of_dtype_range_cases": 16,
+          "valid_bound_cases": 72
+        }
+      },
+      "passed": true,
+      "threshold": "findings.collapsed_cases >= 60 and findings.inverted_bound_cases >= 40 and findings.nan_bound_cases >= 20"
+    },
+    {
+      "description": "Detect all collapsed/invalid-bound cases with false alarms <=2% on at least 60 valid-bound controls",
+      "id": "S3",
+      "observed": {
+        "controls": {
+          "false_positive_rate": 0.0,
+          "false_positives": 0,
+          "total": 112
+        },
+        "detector": {
+          "flagged_invalid": 216,
+          "invalid_cases": 216,
+          "missed": 0,
+          "recall": 1.0
+        }
+      },
+      "passed": true,
+      "threshold": "detector.recall == 1.0 and controls.total >= 60 and controls.false_positive_rate <= 0.02"
+    },
+    {
+      "description": "Safe clip matches the oracle exactly/shape/dtype on at least 60 valid-bound controls and refuses/raises on at least 25 invalid-bound/unsupported cases with zero input mutation",
+      "id": "S4",
+      "observed": {
+        "abstain": {
+          "incorrectly_accepted": 0,
+          "refused": 84,
+          "total": 84
+        },
+        "repair": {
+          "errors": 0,
+          "input_changed": 0,
+          "refused": 84,
+          "structured_refusals": 84,
+          "valid_exact": 80,
+          "valid_total": 80,
+          "value_shape_changed": 0
+        }
+      },
+      "passed": true,
+      "threshold": "repair.valid_exact >= 60 and repair.value_shape_changed == 0 and repair.refused >= 25 and abstain.incorrectly_accepted == 0"
+    }
+  ],
+  "evidence_sha256": {
+    "calls.json": "5f1e16c06e328a6492287a733ae279a7c597b91dcbe005103c617bd96365fcbd",
+    "findings.md": "df8a0b67c03596af557fc1f319aa93d26cdaf489ff3e47b945e0e414a47ec0c5",
+    "repairs.json": "10ff9e20f9ffee7d5050dcacf67541ecda4f3fe6b4b731b0d74da4694f40b3c1"
+  },
+  "flags": {
+    "abstention_enforced": true,
+    "collapsed_cases_threshold_met": true,
+    "controls_fpr_threshold_met": true,
+    "detector_recall_one": true,
+    "evidence_integrity_ok": true,
+    "gate_passed": true,
+    "inverted_bound_cases_threshold_met": true,
+    "nan_bound_cases_threshold_met": true,
+    "oracle_agreements_threshold_met": true,
+    "repair_valid_exact_threshold_met": true,
+    "repair_value_shape_unchanged": true,
+    "silent_collapse_reproduced": true
+  },
+  "gate_passed": true,
+  "gate_source": "GATE.md (pre-registered, copied from proposals/batch-12-local.md section 15 clipbounds)",
+  "kill_criteria": [
+    {
+      "description": "No silent inverted/NaN bound collapse is reproduced on pinned NumPy/PyTorch",
+      "id": "K1",
+      "observed": {
+        "findings": {
+          "collapsed_cases": 152,
+          "inverted_bound_cases": 72,
+          "nan_bound_cases": 64
+        }
+      },
+      "triggered": false
+    },
+    {
+      "description": "Any safe_clip changes a valid value/shape/dtype or leaves the input mutated",
+      "id": "K2",
+      "observed": {
+        "repair": {
+          "input_changed": 0,
+          "valid_exact": 80,
+          "valid_total": 80,
+          "value_shape_changed": 0
+        }
+      },
+      "triggered": false
+    },
+    {
+      "description": "An invalid/unsupported bound or input receives a definitive clipped tensor",
+      "id": "K3",
+      "observed": {
+        "abstain": {
+          "incorrectly_accepted": 0,
+          "refused": 84,
+          "total": 84
+        }
+      },
+      "triggered": false
+    },
+    {
+      "description": "Checked-in evidence is missing, malformed, hash-mismatched, or summary-inconsistent; gate fails closed",
+      "id": "K4",
+      "observed": {
+        "integrity": {
+          "issues": [],
+          "ok": true
+        }
+      },
+      "triggered": false
+    }
+  ],
+  "kill_triggered": false,
+  "schema": "clipbounds.gate/v1"
+}

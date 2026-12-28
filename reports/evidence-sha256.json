@@ -1,0 +1,8 @@
+{
+  "files": {
+    "calls.json": "5f1e16c06e328a6492287a733ae279a7c597b91dcbe005103c617bd96365fcbd",
+    "findings.md": "df8a0b67c03596af557fc1f319aa93d26cdaf489ff3e47b945e0e414a47ec0c5",
+    "repairs.json": "10ff9e20f9ffee7d5050dcacf67541ecda4f3fe6b4b731b0d74da4694f40b3c1"
+  },
+  "schema": "clipbounds.evidence-sha256/v1"
+}

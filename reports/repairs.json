@@ -1,0 +1,8135 @@
+{
+  "abstain": {
+    "incorrectly_accepted": 0,
+    "refused": 84,
+    "structured_refusals": 84,
+    "total": 84
+  },
+  "numpy_version": "2.5.5",
+  "repair": {
+    "errors": 0,
+    "input_changed": 0,
+    "invalid_bound_cases": 68,
+    "refused": 84,
+    "structured_refusals": 84,
+    "unsupported_input_cases": 16,
+    "valid_exact": 80,
+    "valid_total": 80,
+    "value_shape_changed": 0
+  },
+  "rows": [
+    {
+      "bounds": {
+        "max": 2.0,
+        "min": -1.0
+      },
+      "case_kind": "valid",
+      "dtype": "float64",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "numpy",
+      "outcome": "returned",
+      "repair_id": "repair-0000",
+      "returned_dtype": "float64",
+      "returned_shape": [
+        4
+      ],
+      "returned_values": [
+        -1.0,
+        0.0,
+        0.5,
+        2.0
+      ],
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 2.0,
+        "min": -1.0
+      },
+      "case_kind": "valid",
+      "dtype": "float64",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "torch",
+      "outcome": "returned",
+      "repair_id": "repair-0001",
+      "returned_dtype": "float64",
+      "returned_shape": [
+        4
+      ],
+      "returned_values": [
+        -1.0,
+        0.0,
+        0.5,
+        2.0
+      ],
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": 0.0
+      },
+      "case_kind": "valid",
+      "dtype": "float64",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "numpy",
+      "outcome": "returned",
+      "repair_id": "repair-0002",
+      "returned_dtype": "float64",
+      "returned_shape": [
+        4
+      ],
+      "returned_values": [
+        0.0,
+        0.0,
+        0.5,
+        1.0
+      ],
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": 0.0
+      },
+      "case_kind": "valid",
+      "dtype": "float64",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "torch",
+      "outcome": "returned",
+      "repair_id": "repair-0003",
+      "returned_dtype": "float64",
+      "returned_shape": [
+        4
+      ],
+      "returned_values": [
+        0.0,
+        0.0,
+        0.5,
+        1.0
+      ],
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": 1.0
+      },
+      "case_kind": "valid",
+      "dtype": "float64",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "numpy",
+      "outcome": "returned",
+      "repair_id": "repair-0004",
+      "returned_dtype": "float64",
+      "returned_shape": [
+        4
+      ],
+      "returned_values": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": 1.0
+      },
+      "case_kind": "valid",
+      "dtype": "float64",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "torch",
+      "outcome": "returned",
+      "repair_id": "repair-0005",
+      "returned_dtype": "float64",
+      "returned_shape": [
+        4
+      ],
+      "returned_values": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 0.0,
+        "min": 0.0
+      },
+      "case_kind": "valid",
+      "dtype": "float64",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "numpy",
+      "outcome": "returned",
+      "repair_id": "repair-0006",
+      "returned_dtype": "float64",
+      "returned_shape": [
+        4
+      ],
+      "returned_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 0.0,
+        "min": 0.0
+      },
+      "case_kind": "valid",
+      "dtype": "float64",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "torch",
+      "outcome": "returned",
+      "repair_id": "repair-0007",
+      "returned_dtype": "float64",
+      "returned_shape": [
+        4
+      ],
+      "returned_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 2.0,
+        "min": -1.0
+      },
+      "case_kind": "valid",
+      "dtype": "float64",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_before": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "library": "numpy",
+      "outcome": "returned",
+      "repair_id": "repair-0008",
+      "returned_dtype": "float64",
+      "returned_shape": [
+        5
+      ],
+      "returned_values": [
+        -1.0,
+        "NaN",
+        0.5,
+        2.0,
+        -1.0
+      ],
+      "shape": [
+        5
+      ]
+    },
+    {
+      "bounds": {
+        "max": 2.0,
+        "min": -1.0
+      },
+      "case_kind": "valid",
+      "dtype": "float64",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_before": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "library": "torch",
+      "outcome": "returned",
+      "repair_id": "repair-0009",
+      "returned_dtype": "float64",
+      "returned_shape": [
+        5
+      ],
+      "returned_values": [
+        -1.0,
+        "NaN",
+        0.5,
+        2.0,
+        -1.0
+      ],
+      "shape": [
+        5
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": 0.0
+      },
+      "case_kind": "valid",
+      "dtype": "float64",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_before": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "library": "numpy",
+      "outcome": "returned",
+      "repair_id": "repair-0010",
+      "returned_dtype": "float64",
+      "returned_shape": [
+        5
+      ],
+      "returned_values": [
+        0.0,
+        "NaN",
+        0.5,
+        1.0,
+        0.0
+      ],
+      "shape": [
+        5
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": 0.0
+      },
+      "case_kind": "valid",
+      "dtype": "float64",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_before": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "library": "torch",
+      "outcome": "returned",
+      "repair_id": "repair-0011",
+      "returned_dtype": "float64",
+      "returned_shape": [
+        5
+      ],
+      "returned_values": [
+        0.0,
+        "NaN",
+        0.5,
+        1.0,
+        0.0
+      ],
+      "shape": [
+        5
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": 1.0
+      },
+      "case_kind": "valid",
+      "dtype": "float64",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_before": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "library": "numpy",
+      "outcome": "returned",
+      "repair_id": "repair-0012",
+      "returned_dtype": "float64",
+      "returned_shape": [
+        5
+      ],
+      "returned_values": [
+        1.0,
+        "NaN",
+        1.0,
+        1.0,
+        1.0
+      ],
+      "shape": [
+        5
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": 1.0
+      },
+      "case_kind": "valid",
+      "dtype": "float64",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_before": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "library": "torch",
+      "outcome": "returned",
+      "repair_id": "repair-0013",
+      "returned_dtype": "float64",
+      "returned_shape": [
+        5
+      ],
+      "returned_values": [
+        1.0,
+        "NaN",
+        1.0,
+        1.0,
+        1.0
+      ],
+      "shape": [
+        5
+      ]
+    },
+    {
+      "bounds": {
+        "max": 0.0,
+        "min": 0.0
+      },
+      "case_kind": "valid",
+      "dtype": "float64",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_before": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "library": "numpy",
+      "outcome": "returned",
+      "repair_id": "repair-0014",
+      "returned_dtype": "float64",
+      "returned_shape": [
+        5
+      ],
+      "returned_values": [
+        0.0,
+        "NaN",
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": [
+        5
+      ]
+    },
+    {
+      "bounds": {
+        "max": 0.0,
+        "min": 0.0
+      },
+      "case_kind": "valid",
+      "dtype": "float64",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_before": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "library": "torch",
+      "outcome": "returned",
+      "repair_id": "repair-0015",
+      "returned_dtype": "float64",
+      "returned_shape": [
+        5
+      ],
+      "returned_values": [
+        0.0,
+        "NaN",
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": [
+        5
+      ]
+    },
+    {
+      "bounds": {
+        "max": 2.0,
+        "min": -1.0
+      },
+      "case_kind": "valid",
+      "dtype": "float64",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        [
+          -1.5,
+          0.25,
+          3.0
+        ],
+        [
+          2.0,
+          -3.0,
+          1.25
+        ]
+      ],
+      "input_before": [
+        [
+          -1.5,
+          0.25,
+          3.0
+        ],
+        [
+          2.0,
+          -3.0,
+          1.25
+        ]
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        [
+          -1.5,
+          0.25,
+          3.0
+        ],
+        [
+          2.0,
+          -3.0,
+          1.25
+        ]
+      ],
+      "library": "numpy",
+      "outcome": "returned",
+      "repair_id": "repair-0016",
+      "returned_dtype": "float64",
+      "returned_shape": [
+        2,
+        3
+      ],
+      "returned_values": [
+        [
+          -1.0,
+          0.25,
+          2.0
+        ],
+        [
+          2.0,
+          -1.0,
+          1.25
+        ]
+      ],
+      "shape": [
+        2,
+        3
+      ]
+    },
+    {
+      "bounds": {
+        "max": 2.0,
+        "min": -1.0
+      },
+      "case_kind": "valid",
+      "dtype": "float64",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        [
+          -1.5,
+          0.25,
+          3.0
+        ],
+        [
+          2.0,
+          -3.0,
+          1.25
+        ]
+      ],
+      "input_before": [
+        [
+          -1.5,
+          0.25,
+          3.0
+        ],
+        [
+          2.0,
+          -3.0,
+          1.25
+        ]
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        [
+          -1.5,
+          0.25,
+          3.0
+        ],
+        [
+          2.0,
+          -3.0,
+          1.25
+        ]
+      ],
+      "library": "torch",
+      "outcome": "returned",
+      "repair_id": "repair-0017",
+      "returned_dtype": "float64",
+      "returned_shape": [
+        2,
+        3
+      ],
+      "returned_values": [
+        [
+          -1.0,
+          0.25,
+          2.0
+        ],
+        [
+          2.0,
+          -1.0,
+          1.25
+        ]
+      ],
+      "shape": [
+        2,
+        3
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": 0.0
+      },
+      "case_kind": "valid",
+      "dtype": "float64",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        [
+          -1.5,
+          0.25,
+          3.0
+        ],
+        [
+          2.0,
+          -3.0,
+          1.25
+        ]
+      ],
+      "input_before": [
+        [
+          -1.5,
+          0.25,
+          3.0
+        ],
+        [
+          2.0,
+          -3.0,
+          1.25
+        ]
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        [
+          -1.5,
+          0.25,
+          3.0
+        ],
+        [
+          2.0,
+          -3.0,
+          1.25
+        ]
+      ],
+      "library": "numpy",
+      "outcome": "returned",
+      "repair_id": "repair-0018",
+      "returned_dtype": "float64",
+      "returned_shape": [
+        2,
+        3
+      ],
+      "returned_values": [
+        [
+          0.0,
+          0.25,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "shape": [
+        2,
+        3
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": 0.0
+      },
+      "case_kind": "valid",
+      "dtype": "float64",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        [
+          -1.5,
+          0.25,
+          3.0
+        ],
+        [
+          2.0,
+          -3.0,
+          1.25
+        ]
+      ],
+      "input_before": [
+        [
+          -1.5,
+          0.25,
+          3.0
+        ],
+        [
+          2.0,
+          -3.0,
+          1.25
+        ]
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        [
+          -1.5,
+          0.25,
+          3.0
+        ],
+        [
+          2.0,
+          -3.0,
+          1.25
+        ]
+      ],
+      "library": "torch",
+      "outcome": "returned",
+      "repair_id": "repair-0019",
+      "returned_dtype": "float64",
+      "returned_shape": [
+        2,
+        3
+      ],
+      "returned_values": [
+        [
+          0.0,
+          0.25,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "shape": [
+        2,
+        3
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": 1.0
+      },
+      "case_kind": "valid",
+      "dtype": "float64",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        [
+          -1.5,
+          0.25,
+          3.0
+        ],
+        [
+          2.0,
+          -3.0,
+          1.25
+        ]
+      ],
+      "input_before": [
+        [
+          -1.5,
+          0.25,
+          3.0
+        ],
+        [
+          2.0,
+          -3.0,
+          1.25
+        ]
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        [
+          -1.5,
+          0.25,
+          3.0
+        ],
+        [
+          2.0,
+          -3.0,
+          1.25
+        ]
+      ],
+      "library": "numpy",
+      "outcome": "returned",
+      "repair_id": "repair-0020",
+      "returned_dtype": "float64",
+      "returned_shape": [
+        2,
+        3
+      ],
+      "returned_values": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "shape": [
+        2,
+        3
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": 1.0
+      },
+      "case_kind": "valid",
+      "dtype": "float64",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        [
+          -1.5,
+          0.25,
+          3.0
+        ],
+        [
+          2.0,
+          -3.0,
+          1.25
+        ]
+      ],
+      "input_before": [
+        [
+          -1.5,
+          0.25,
+          3.0
+        ],
+        [
+          2.0,
+          -3.0,
+          1.25
+        ]
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        [
+          -1.5,
+          0.25,
+          3.0
+        ],
+        [
+          2.0,
+          -3.0,
+          1.25
+        ]
+      ],
+      "library": "torch",
+      "outcome": "returned",
+      "repair_id": "repair-0021",
+      "returned_dtype": "float64",
+      "returned_shape": [
+        2,
+        3
+      ],
+      "returned_values": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "shape": [
+        2,
+        3
+      ]
+    },
+    {
+      "bounds": {
+        "max": 0.0,
+        "min": 0.0
+      },
+      "case_kind": "valid",
+      "dtype": "float64",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        [
+          -1.5,
+          0.25,
+          3.0
+        ],
+        [
+          2.0,
+          -3.0,
+          1.25
+        ]
+      ],
+      "input_before": [
+        [
+          -1.5,
+          0.25,
+          3.0
+        ],
+        [
+          2.0,
+          -3.0,
+          1.25
+        ]
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        [
+          -1.5,
+          0.25,
+          3.0
+        ],
+        [
+          2.0,
+          -3.0,
+          1.25
+        ]
+      ],
+      "library": "numpy",
+      "outcome": "returned",
+      "repair_id": "repair-0022",
+      "returned_dtype": "float64",
+      "returned_shape": [
+        2,
+        3
+      ],
+      "returned_values": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "shape": [
+        2,
+        3
+      ]
+    },
+    {
+      "bounds": {
+        "max": 0.0,
+        "min": 0.0
+      },
+      "case_kind": "valid",
+      "dtype": "float64",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        [
+          -1.5,
+          0.25,
+          3.0
+        ],
+        [
+          2.0,
+          -3.0,
+          1.25
+        ]
+      ],
+      "input_before": [
+        [
+          -1.5,
+          0.25,
+          3.0
+        ],
+        [
+          2.0,
+          -3.0,
+          1.25
+        ]
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        [
+          -1.5,
+          0.25,
+          3.0
+        ],
+        [
+          2.0,
+          -3.0,
+          1.25
+        ]
+      ],
+      "library": "torch",
+      "outcome": "returned",
+      "repair_id": "repair-0023",
+      "returned_dtype": "float64",
+      "returned_shape": [
+        2,
+        3
+      ],
+      "returned_values": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "shape": [
+        2,
+        3
+      ]
+    },
+    {
+      "bounds": {
+        "max": 2.0,
+        "min": -1.0
+      },
+      "case_kind": "valid",
+      "dtype": "float64",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_before": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "library": "numpy",
+      "outcome": "returned",
+      "repair_id": "repair-0024",
+      "returned_dtype": "float64",
+      "returned_shape": [
+        2,
+        3
+      ],
+      "returned_values": [
+        [
+          -1.0,
+          "NaN",
+          2.0
+        ],
+        [
+          2.0,
+          -1.0,
+          0.5
+        ]
+      ],
+      "shape": [
+        2,
+        3
+      ]
+    },
+    {
+      "bounds": {
+        "max": 2.0,
+        "min": -1.0
+      },
+      "case_kind": "valid",
+      "dtype": "float64",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_before": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "library": "torch",
+      "outcome": "returned",
+      "repair_id": "repair-0025",
+      "returned_dtype": "float64",
+      "returned_shape": [
+        2,
+        3
+      ],
+      "returned_values": [
+        [
+          -1.0,
+          "NaN",
+          2.0
+        ],
+        [
+          2.0,
+          -1.0,
+          0.5
+        ]
+      ],
+      "shape": [
+        2,
+        3
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": 0.0
+      },
+      "case_kind": "valid",
+      "dtype": "float64",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_before": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "library": "numpy",
+      "outcome": "returned",
+      "repair_id": "repair-0026",
+      "returned_dtype": "float64",
+      "returned_shape": [
+        2,
+        3
+      ],
+      "returned_values": [
+        [
+          0.0,
+          "NaN",
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.5
+        ]
+      ],
+      "shape": [
+        2,
+        3
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": 0.0
+      },
+      "case_kind": "valid",
+      "dtype": "float64",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_before": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "library": "torch",
+      "outcome": "returned",
+      "repair_id": "repair-0027",
+      "returned_dtype": "float64",
+      "returned_shape": [
+        2,
+        3
+      ],
+      "returned_values": [
+        [
+          0.0,
+          "NaN",
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.5
+        ]
+      ],
+      "shape": [
+        2,
+        3
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": 1.0
+      },
+      "case_kind": "valid",
+      "dtype": "float64",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_before": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "library": "numpy",
+      "outcome": "returned",
+      "repair_id": "repair-0028",
+      "returned_dtype": "float64",
+      "returned_shape": [
+        2,
+        3
+      ],
+      "returned_values": [
+        [
+          1.0,
+          "NaN",
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "shape": [
+        2,
+        3
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": 1.0
+      },
+      "case_kind": "valid",
+      "dtype": "float64",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_before": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "library": "torch",
+      "outcome": "returned",
+      "repair_id": "repair-0029",
+      "returned_dtype": "float64",
+      "returned_shape": [
+        2,
+        3
+      ],
+      "returned_values": [
+        [
+          1.0,
+          "NaN",
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "shape": [
+        2,
+        3
+      ]
+    },
+    {
+      "bounds": {
+        "max": 0.0,
+        "min": 0.0
+      },
+      "case_kind": "valid",
+      "dtype": "float64",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_before": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "library": "numpy",
+      "outcome": "returned",
+      "repair_id": "repair-0030",
+      "returned_dtype": "float64",
+      "returned_shape": [
+        2,
+        3
+      ],
+      "returned_values": [
+        [
+          0.0,
+          "NaN",
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "shape": [
+        2,
+        3
+      ]
+    },
+    {
+      "bounds": {
+        "max": 0.0,
+        "min": 0.0
+      },
+      "case_kind": "valid",
+      "dtype": "float64",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_before": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "library": "torch",
+      "outcome": "returned",
+      "repair_id": "repair-0031",
+      "returned_dtype": "float64",
+      "returned_shape": [
+        2,
+        3
+      ],
+      "returned_values": [
+        [
+          0.0,
+          "NaN",
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "shape": [
+        2,
+        3
+      ]
+    },
+    {
+      "bounds": {
+        "max": 2.0,
+        "min": -1.0
+      },
+      "case_kind": "valid",
+      "dtype": "float32",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "numpy",
+      "outcome": "returned",
+      "repair_id": "repair-0032",
+      "returned_dtype": "float32",
+      "returned_shape": [
+        4
+      ],
+      "returned_values": [
+        -1.0,
+        0.0,
+        0.5,
+        2.0
+      ],
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 2.0,
+        "min": -1.0
+      },
+      "case_kind": "valid",
+      "dtype": "float32",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "torch",
+      "outcome": "returned",
+      "repair_id": "repair-0033",
+      "returned_dtype": "float32",
+      "returned_shape": [
+        4
+      ],
+      "returned_values": [
+        -1.0,
+        0.0,
+        0.5,
+        2.0
+      ],
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": 0.0
+      },
+      "case_kind": "valid",
+      "dtype": "float32",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "numpy",
+      "outcome": "returned",
+      "repair_id": "repair-0034",
+      "returned_dtype": "float32",
+      "returned_shape": [
+        4
+      ],
+      "returned_values": [
+        0.0,
+        0.0,
+        0.5,
+        1.0
+      ],
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": 0.0
+      },
+      "case_kind": "valid",
+      "dtype": "float32",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "torch",
+      "outcome": "returned",
+      "repair_id": "repair-0035",
+      "returned_dtype": "float32",
+      "returned_shape": [
+        4
+      ],
+      "returned_values": [
+        0.0,
+        0.0,
+        0.5,
+        1.0
+      ],
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": 1.0
+      },
+      "case_kind": "valid",
+      "dtype": "float32",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "numpy",
+      "outcome": "returned",
+      "repair_id": "repair-0036",
+      "returned_dtype": "float32",
+      "returned_shape": [
+        4
+      ],
+      "returned_values": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": 1.0
+      },
+      "case_kind": "valid",
+      "dtype": "float32",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "torch",
+      "outcome": "returned",
+      "repair_id": "repair-0037",
+      "returned_dtype": "float32",
+      "returned_shape": [
+        4
+      ],
+      "returned_values": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 0.0,
+        "min": 0.0
+      },
+      "case_kind": "valid",
+      "dtype": "float32",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "numpy",
+      "outcome": "returned",
+      "repair_id": "repair-0038",
+      "returned_dtype": "float32",
+      "returned_shape": [
+        4
+      ],
+      "returned_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 0.0,
+        "min": 0.0
+      },
+      "case_kind": "valid",
+      "dtype": "float32",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "torch",
+      "outcome": "returned",
+      "repair_id": "repair-0039",
+      "returned_dtype": "float32",
+      "returned_shape": [
+        4
+      ],
+      "returned_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 2.0,
+        "min": -1.0
+      },
+      "case_kind": "valid",
+      "dtype": "float32",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_before": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "library": "numpy",
+      "outcome": "returned",
+      "repair_id": "repair-0040",
+      "returned_dtype": "float32",
+      "returned_shape": [
+        5
+      ],
+      "returned_values": [
+        -1.0,
+        "NaN",
+        0.5,
+        2.0,
+        -1.0
+      ],
+      "shape": [
+        5
+      ]
+    },
+    {
+      "bounds": {
+        "max": 2.0,
+        "min": -1.0
+      },
+      "case_kind": "valid",
+      "dtype": "float32",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_before": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "library": "torch",
+      "outcome": "returned",
+      "repair_id": "repair-0041",
+      "returned_dtype": "float32",
+      "returned_shape": [
+        5
+      ],
+      "returned_values": [
+        -1.0,
+        "NaN",
+        0.5,
+        2.0,
+        -1.0
+      ],
+      "shape": [
+        5
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": 0.0
+      },
+      "case_kind": "valid",
+      "dtype": "float32",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_before": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "library": "numpy",
+      "outcome": "returned",
+      "repair_id": "repair-0042",
+      "returned_dtype": "float32",
+      "returned_shape": [
+        5
+      ],
+      "returned_values": [
+        0.0,
+        "NaN",
+        0.5,
+        1.0,
+        0.0
+      ],
+      "shape": [
+        5
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": 0.0
+      },
+      "case_kind": "valid",
+      "dtype": "float32",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_before": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "library": "torch",
+      "outcome": "returned",
+      "repair_id": "repair-0043",
+      "returned_dtype": "float32",
+      "returned_shape": [
+        5
+      ],
+      "returned_values": [
+        0.0,
+        "NaN",
+        0.5,
+        1.0,
+        0.0
+      ],
+      "shape": [
+        5
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": 1.0
+      },
+      "case_kind": "valid",
+      "dtype": "float32",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_before": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "library": "numpy",
+      "outcome": "returned",
+      "repair_id": "repair-0044",
+      "returned_dtype": "float32",
+      "returned_shape": [
+        5
+      ],
+      "returned_values": [
+        1.0,
+        "NaN",
+        1.0,
+        1.0,
+        1.0
+      ],
+      "shape": [
+        5
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": 1.0
+      },
+      "case_kind": "valid",
+      "dtype": "float32",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_before": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "library": "torch",
+      "outcome": "returned",
+      "repair_id": "repair-0045",
+      "returned_dtype": "float32",
+      "returned_shape": [
+        5
+      ],
+      "returned_values": [
+        1.0,
+        "NaN",
+        1.0,
+        1.0,
+        1.0
+      ],
+      "shape": [
+        5
+      ]
+    },
+    {
+      "bounds": {
+        "max": 0.0,
+        "min": 0.0
+      },
+      "case_kind": "valid",
+      "dtype": "float32",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_before": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "library": "numpy",
+      "outcome": "returned",
+      "repair_id": "repair-0046",
+      "returned_dtype": "float32",
+      "returned_shape": [
+        5
+      ],
+      "returned_values": [
+        0.0,
+        "NaN",
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": [
+        5
+      ]
+    },
+    {
+      "bounds": {
+        "max": 0.0,
+        "min": 0.0
+      },
+      "case_kind": "valid",
+      "dtype": "float32",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_before": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "library": "torch",
+      "outcome": "returned",
+      "repair_id": "repair-0047",
+      "returned_dtype": "float32",
+      "returned_shape": [
+        5
+      ],
+      "returned_values": [
+        0.0,
+        "NaN",
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": [
+        5
+      ]
+    },
+    {
+      "bounds": {
+        "max": 2.0,
+        "min": -1.0
+      },
+      "case_kind": "valid",
+      "dtype": "float32",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_before": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "library": "numpy",
+      "outcome": "returned",
+      "repair_id": "repair-0048",
+      "returned_dtype": "float32",
+      "returned_shape": [
+        2,
+        3
+      ],
+      "returned_values": [
+        [
+          -1.0,
+          "NaN",
+          2.0
+        ],
+        [
+          2.0,
+          -1.0,
+          0.5
+        ]
+      ],
+      "shape": [
+        2,
+        3
+      ]
+    },
+    {
+      "bounds": {
+        "max": 2.0,
+        "min": -1.0
+      },
+      "case_kind": "valid",
+      "dtype": "float32",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_before": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "library": "torch",
+      "outcome": "returned",
+      "repair_id": "repair-0049",
+      "returned_dtype": "float32",
+      "returned_shape": [
+        2,
+        3
+      ],
+      "returned_values": [
+        [
+          -1.0,
+          "NaN",
+          2.0
+        ],
+        [
+          2.0,
+          -1.0,
+          0.5
+        ]
+      ],
+      "shape": [
+        2,
+        3
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": 0.0
+      },
+      "case_kind": "valid",
+      "dtype": "float32",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_before": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "library": "numpy",
+      "outcome": "returned",
+      "repair_id": "repair-0050",
+      "returned_dtype": "float32",
+      "returned_shape": [
+        2,
+        3
+      ],
+      "returned_values": [
+        [
+          0.0,
+          "NaN",
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.5
+        ]
+      ],
+      "shape": [
+        2,
+        3
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": 0.0
+      },
+      "case_kind": "valid",
+      "dtype": "float32",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_before": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "library": "torch",
+      "outcome": "returned",
+      "repair_id": "repair-0051",
+      "returned_dtype": "float32",
+      "returned_shape": [
+        2,
+        3
+      ],
+      "returned_values": [
+        [
+          0.0,
+          "NaN",
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.5
+        ]
+      ],
+      "shape": [
+        2,
+        3
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": 1.0
+      },
+      "case_kind": "valid",
+      "dtype": "float32",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_before": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "library": "numpy",
+      "outcome": "returned",
+      "repair_id": "repair-0052",
+      "returned_dtype": "float32",
+      "returned_shape": [
+        2,
+        3
+      ],
+      "returned_values": [
+        [
+          1.0,
+          "NaN",
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "shape": [
+        2,
+        3
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": 1.0
+      },
+      "case_kind": "valid",
+      "dtype": "float32",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_before": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "library": "torch",
+      "outcome": "returned",
+      "repair_id": "repair-0053",
+      "returned_dtype": "float32",
+      "returned_shape": [
+        2,
+        3
+      ],
+      "returned_values": [
+        [
+          1.0,
+          "NaN",
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "shape": [
+        2,
+        3
+      ]
+    },
+    {
+      "bounds": {
+        "max": 0.0,
+        "min": 0.0
+      },
+      "case_kind": "valid",
+      "dtype": "float32",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_before": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "library": "numpy",
+      "outcome": "returned",
+      "repair_id": "repair-0054",
+      "returned_dtype": "float32",
+      "returned_shape": [
+        2,
+        3
+      ],
+      "returned_values": [
+        [
+          0.0,
+          "NaN",
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "shape": [
+        2,
+        3
+      ]
+    },
+    {
+      "bounds": {
+        "max": 0.0,
+        "min": 0.0
+      },
+      "case_kind": "valid",
+      "dtype": "float32",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_before": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "library": "torch",
+      "outcome": "returned",
+      "repair_id": "repair-0055",
+      "returned_dtype": "float32",
+      "returned_shape": [
+        2,
+        3
+      ],
+      "returned_values": [
+        [
+          0.0,
+          "NaN",
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "shape": [
+        2,
+        3
+      ]
+    },
+    {
+      "bounds": {
+        "max": 2.0,
+        "min": -1.0
+      },
+      "case_kind": "valid",
+      "dtype": "float64",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -0.75,
+        0.125,
+        2.5,
+        -1.25,
+        3.75,
+        0.0
+      ],
+      "input_before": [
+        -0.75,
+        0.125,
+        2.5,
+        -1.25,
+        3.75,
+        0.0
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -0.75,
+        0.125,
+        2.5,
+        -1.25,
+        3.75,
+        0.0
+      ],
+      "library": "numpy",
+      "outcome": "returned",
+      "repair_id": "repair-0056",
+      "returned_dtype": "float64",
+      "returned_shape": [
+        6
+      ],
+      "returned_values": [
+        -0.75,
+        0.125,
+        2.0,
+        -1.0,
+        2.0,
+        0.0
+      ],
+      "shape": [
+        6
+      ]
+    },
+    {
+      "bounds": {
+        "max": 2.0,
+        "min": -1.0
+      },
+      "case_kind": "valid",
+      "dtype": "float64",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -0.75,
+        0.125,
+        2.5,
+        -1.25,
+        3.75,
+        0.0
+      ],
+      "input_before": [
+        -0.75,
+        0.125,
+        2.5,
+        -1.25,
+        3.75,
+        0.0
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -0.75,
+        0.125,
+        2.5,
+        -1.25,
+        3.75,
+        0.0
+      ],
+      "library": "torch",
+      "outcome": "returned",
+      "repair_id": "repair-0057",
+      "returned_dtype": "float64",
+      "returned_shape": [
+        6
+      ],
+      "returned_values": [
+        -0.75,
+        0.125,
+        2.0,
+        -1.0,
+        2.0,
+        0.0
+      ],
+      "shape": [
+        6
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": 0.0
+      },
+      "case_kind": "valid",
+      "dtype": "float64",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -0.75,
+        0.125,
+        2.5,
+        -1.25,
+        3.75,
+        0.0
+      ],
+      "input_before": [
+        -0.75,
+        0.125,
+        2.5,
+        -1.25,
+        3.75,
+        0.0
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -0.75,
+        0.125,
+        2.5,
+        -1.25,
+        3.75,
+        0.0
+      ],
+      "library": "numpy",
+      "outcome": "returned",
+      "repair_id": "repair-0058",
+      "returned_dtype": "float64",
+      "returned_shape": [
+        6
+      ],
+      "returned_values": [
+        0.0,
+        0.125,
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "shape": [
+        6
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": 0.0
+      },
+      "case_kind": "valid",
+      "dtype": "float64",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -0.75,
+        0.125,
+        2.5,
+        -1.25,
+        3.75,
+        0.0
+      ],
+      "input_before": [
+        -0.75,
+        0.125,
+        2.5,
+        -1.25,
+        3.75,
+        0.0
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -0.75,
+        0.125,
+        2.5,
+        -1.25,
+        3.75,
+        0.0
+      ],
+      "library": "torch",
+      "outcome": "returned",
+      "repair_id": "repair-0059",
+      "returned_dtype": "float64",
+      "returned_shape": [
+        6
+      ],
+      "returned_values": [
+        0.0,
+        0.125,
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "shape": [
+        6
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": 1.0
+      },
+      "case_kind": "valid",
+      "dtype": "float64",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -0.75,
+        0.125,
+        2.5,
+        -1.25,
+        3.75,
+        0.0
+      ],
+      "input_before": [
+        -0.75,
+        0.125,
+        2.5,
+        -1.25,
+        3.75,
+        0.0
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -0.75,
+        0.125,
+        2.5,
+        -1.25,
+        3.75,
+        0.0
+      ],
+      "library": "numpy",
+      "outcome": "returned",
+      "repair_id": "repair-0060",
+      "returned_dtype": "float64",
+      "returned_shape": [
+        6
+      ],
+      "returned_values": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "shape": [
+        6
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": 1.0
+      },
+      "case_kind": "valid",
+      "dtype": "float64",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -0.75,
+        0.125,
+        2.5,
+        -1.25,
+        3.75,
+        0.0
+      ],
+      "input_before": [
+        -0.75,
+        0.125,
+        2.5,
+        -1.25,
+        3.75,
+        0.0
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -0.75,
+        0.125,
+        2.5,
+        -1.25,
+        3.75,
+        0.0
+      ],
+      "library": "torch",
+      "outcome": "returned",
+      "repair_id": "repair-0061",
+      "returned_dtype": "float64",
+      "returned_shape": [
+        6
+      ],
+      "returned_values": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "shape": [
+        6
+      ]
+    },
+    {
+      "bounds": {
+        "max": 0.0,
+        "min": 0.0
+      },
+      "case_kind": "valid",
+      "dtype": "float64",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -0.75,
+        0.125,
+        2.5,
+        -1.25,
+        3.75,
+        0.0
+      ],
+      "input_before": [
+        -0.75,
+        0.125,
+        2.5,
+        -1.25,
+        3.75,
+        0.0
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -0.75,
+        0.125,
+        2.5,
+        -1.25,
+        3.75,
+        0.0
+      ],
+      "library": "numpy",
+      "outcome": "returned",
+      "repair_id": "repair-0062",
+      "returned_dtype": "float64",
+      "returned_shape": [
+        6
+      ],
+      "returned_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": [
+        6
+      ]
+    },
+    {
+      "bounds": {
+        "max": 0.0,
+        "min": 0.0
+      },
+      "case_kind": "valid",
+      "dtype": "float64",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -0.75,
+        0.125,
+        2.5,
+        -1.25,
+        3.75,
+        0.0
+      ],
+      "input_before": [
+        -0.75,
+        0.125,
+        2.5,
+        -1.25,
+        3.75,
+        0.0
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -0.75,
+        0.125,
+        2.5,
+        -1.25,
+        3.75,
+        0.0
+      ],
+      "library": "torch",
+      "outcome": "returned",
+      "repair_id": "repair-0063",
+      "returned_dtype": "float64",
+      "returned_shape": [
+        6
+      ],
+      "returned_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": [
+        6
+      ]
+    },
+    {
+      "bounds": {
+        "max": 4,
+        "min": -2
+      },
+      "case_kind": "valid",
+      "dtype": "int32",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "input_before": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "library": "numpy",
+      "outcome": "returned",
+      "repair_id": "repair-0064",
+      "returned_dtype": "int32",
+      "returned_shape": [
+        4
+      ],
+      "returned_values": [
+        -2,
+        0,
+        3,
+        4
+      ],
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 4,
+        "min": -2
+      },
+      "case_kind": "valid",
+      "dtype": "int32",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "input_before": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "library": "torch",
+      "outcome": "returned",
+      "repair_id": "repair-0065",
+      "returned_dtype": "int32",
+      "returned_shape": [
+        4
+      ],
+      "returned_values": [
+        -2,
+        0,
+        3,
+        4
+      ],
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 5,
+        "min": 0
+      },
+      "case_kind": "valid",
+      "dtype": "int32",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "input_before": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "library": "numpy",
+      "outcome": "returned",
+      "repair_id": "repair-0066",
+      "returned_dtype": "int32",
+      "returned_shape": [
+        4
+      ],
+      "returned_values": [
+        0,
+        0,
+        3,
+        5
+      ],
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 5,
+        "min": 0
+      },
+      "case_kind": "valid",
+      "dtype": "int32",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "input_before": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "library": "torch",
+      "outcome": "returned",
+      "repair_id": "repair-0067",
+      "returned_dtype": "int32",
+      "returned_shape": [
+        4
+      ],
+      "returned_values": [
+        0,
+        0,
+        3,
+        5
+      ],
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 3,
+        "min": 3
+      },
+      "case_kind": "valid",
+      "dtype": "int32",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "input_before": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "library": "numpy",
+      "outcome": "returned",
+      "repair_id": "repair-0068",
+      "returned_dtype": "int32",
+      "returned_shape": [
+        4
+      ],
+      "returned_values": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 3,
+        "min": 3
+      },
+      "case_kind": "valid",
+      "dtype": "int32",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "input_before": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "library": "torch",
+      "outcome": "returned",
+      "repair_id": "repair-0069",
+      "returned_dtype": "int32",
+      "returned_shape": [
+        4
+      ],
+      "returned_values": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 0,
+        "min": 0
+      },
+      "case_kind": "valid",
+      "dtype": "int32",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "input_before": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "library": "numpy",
+      "outcome": "returned",
+      "repair_id": "repair-0070",
+      "returned_dtype": "int32",
+      "returned_shape": [
+        4
+      ],
+      "returned_values": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 0,
+        "min": 0
+      },
+      "case_kind": "valid",
+      "dtype": "int32",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "input_before": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "library": "torch",
+      "outcome": "returned",
+      "repair_id": "repair-0071",
+      "returned_dtype": "int32",
+      "returned_shape": [
+        4
+      ],
+      "returned_values": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 4,
+        "min": -2
+      },
+      "case_kind": "valid",
+      "dtype": "int32",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        [
+          -2,
+          5
+        ],
+        [
+          0,
+          9
+        ]
+      ],
+      "input_before": [
+        [
+          -2,
+          5
+        ],
+        [
+          0,
+          9
+        ]
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        [
+          -2,
+          5
+        ],
+        [
+          0,
+          9
+        ]
+      ],
+      "library": "numpy",
+      "outcome": "returned",
+      "repair_id": "repair-0072",
+      "returned_dtype": "int32",
+      "returned_shape": [
+        2,
+        2
+      ],
+      "returned_values": [
+        [
+          -2,
+          4
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "shape": [
+        2,
+        2
+      ]
+    },
+    {
+      "bounds": {
+        "max": 4,
+        "min": -2
+      },
+      "case_kind": "valid",
+      "dtype": "int32",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        [
+          -2,
+          5
+        ],
+        [
+          0,
+          9
+        ]
+      ],
+      "input_before": [
+        [
+          -2,
+          5
+        ],
+        [
+          0,
+          9
+        ]
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        [
+          -2,
+          5
+        ],
+        [
+          0,
+          9
+        ]
+      ],
+      "library": "torch",
+      "outcome": "returned",
+      "repair_id": "repair-0073",
+      "returned_dtype": "int32",
+      "returned_shape": [
+        2,
+        2
+      ],
+      "returned_values": [
+        [
+          -2,
+          4
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "shape": [
+        2,
+        2
+      ]
+    },
+    {
+      "bounds": {
+        "max": 5,
+        "min": 0
+      },
+      "case_kind": "valid",
+      "dtype": "int32",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        [
+          -2,
+          5
+        ],
+        [
+          0,
+          9
+        ]
+      ],
+      "input_before": [
+        [
+          -2,
+          5
+        ],
+        [
+          0,
+          9
+        ]
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        [
+          -2,
+          5
+        ],
+        [
+          0,
+          9
+        ]
+      ],
+      "library": "numpy",
+      "outcome": "returned",
+      "repair_id": "repair-0074",
+      "returned_dtype": "int32",
+      "returned_shape": [
+        2,
+        2
+      ],
+      "returned_values": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "shape": [
+        2,
+        2
+      ]
+    },
+    {
+      "bounds": {
+        "max": 5,
+        "min": 0
+      },
+      "case_kind": "valid",
+      "dtype": "int32",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        [
+          -2,
+          5
+        ],
+        [
+          0,
+          9
+        ]
+      ],
+      "input_before": [
+        [
+          -2,
+          5
+        ],
+        [
+          0,
+          9
+        ]
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        [
+          -2,
+          5
+        ],
+        [
+          0,
+          9
+        ]
+      ],
+      "library": "torch",
+      "outcome": "returned",
+      "repair_id": "repair-0075",
+      "returned_dtype": "int32",
+      "returned_shape": [
+        2,
+        2
+      ],
+      "returned_values": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "shape": [
+        2,
+        2
+      ]
+    },
+    {
+      "bounds": {
+        "max": 3,
+        "min": 3
+      },
+      "case_kind": "valid",
+      "dtype": "int32",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        [
+          -2,
+          5
+        ],
+        [
+          0,
+          9
+        ]
+      ],
+      "input_before": [
+        [
+          -2,
+          5
+        ],
+        [
+          0,
+          9
+        ]
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        [
+          -2,
+          5
+        ],
+        [
+          0,
+          9
+        ]
+      ],
+      "library": "numpy",
+      "outcome": "returned",
+      "repair_id": "repair-0076",
+      "returned_dtype": "int32",
+      "returned_shape": [
+        2,
+        2
+      ],
+      "returned_values": [
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "shape": [
+        2,
+        2
+      ]
+    },
+    {
+      "bounds": {
+        "max": 3,
+        "min": 3
+      },
+      "case_kind": "valid",
+      "dtype": "int32",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        [
+          -2,
+          5
+        ],
+        [
+          0,
+          9
+        ]
+      ],
+      "input_before": [
+        [
+          -2,
+          5
+        ],
+        [
+          0,
+          9
+        ]
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        [
+          -2,
+          5
+        ],
+        [
+          0,
+          9
+        ]
+      ],
+      "library": "torch",
+      "outcome": "returned",
+      "repair_id": "repair-0077",
+      "returned_dtype": "int32",
+      "returned_shape": [
+        2,
+        2
+      ],
+      "returned_values": [
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "shape": [
+        2,
+        2
+      ]
+    },
+    {
+      "bounds": {
+        "max": 0,
+        "min": 0
+      },
+      "case_kind": "valid",
+      "dtype": "int32",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        [
+          -2,
+          5
+        ],
+        [
+          0,
+          9
+        ]
+      ],
+      "input_before": [
+        [
+          -2,
+          5
+        ],
+        [
+          0,
+          9
+        ]
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        [
+          -2,
+          5
+        ],
+        [
+          0,
+          9
+        ]
+      ],
+      "library": "numpy",
+      "outcome": "returned",
+      "repair_id": "repair-0078",
+      "returned_dtype": "int32",
+      "returned_shape": [
+        2,
+        2
+      ],
+      "returned_values": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shape": [
+        2,
+        2
+      ]
+    },
+    {
+      "bounds": {
+        "max": 0,
+        "min": 0
+      },
+      "case_kind": "valid",
+      "dtype": "int32",
+      "error_code": null,
+      "error_message": null,
+      "error_type": null,
+      "input_after": [
+        [
+          -2,
+          5
+        ],
+        [
+          0,
+          9
+        ]
+      ],
+      "input_before": [
+        [
+          -2,
+          5
+        ],
+        [
+          0,
+          9
+        ]
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        [
+          -2,
+          5
+        ],
+        [
+          0,
+          9
+        ]
+      ],
+      "library": "torch",
+      "outcome": "returned",
+      "repair_id": "repair-0079",
+      "returned_dtype": "int32",
+      "returned_shape": [
+        2,
+        2
+      ],
+      "returned_values": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shape": [
+        2,
+        2
+      ]
+    },
+    {
+      "bounds": {
+        "max": -1.0,
+        "min": 2.0
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float64",
+      "error_code": "inverted_bounds",
+      "error_message": "inverted bounds: min 2.0 > max -1.0",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0080",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": -1.0,
+        "min": 2.0
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float64",
+      "error_code": "inverted_bounds",
+      "error_message": "inverted bounds: min 2.0 > max -1.0",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "torch",
+      "outcome": "refused",
+      "repair_id": "repair-0081",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": -2.0,
+        "min": 3.0
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float64",
+      "error_code": "inverted_bounds",
+      "error_message": "inverted bounds: min 3.0 > max -2.0",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0082",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": -2.0,
+        "min": 3.0
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float64",
+      "error_code": "inverted_bounds",
+      "error_message": "inverted bounds: min 3.0 > max -2.0",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "torch",
+      "outcome": "refused",
+      "repair_id": "repair-0083",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": -1.0,
+        "min": 2.0
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float64",
+      "error_code": "inverted_bounds",
+      "error_message": "inverted bounds: min 2.0 > max -1.0",
+      "error_type": "BoundsError",
+      "input_after": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_before": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0084",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        2,
+        3
+      ]
+    },
+    {
+      "bounds": {
+        "max": -1.0,
+        "min": 2.0
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float64",
+      "error_code": "inverted_bounds",
+      "error_message": "inverted bounds: min 2.0 > max -1.0",
+      "error_type": "BoundsError",
+      "input_after": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_before": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "library": "torch",
+      "outcome": "refused",
+      "repair_id": "repair-0085",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        2,
+        3
+      ]
+    },
+    {
+      "bounds": {
+        "max": -2.0,
+        "min": 3.0
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float64",
+      "error_code": "inverted_bounds",
+      "error_message": "inverted bounds: min 3.0 > max -2.0",
+      "error_type": "BoundsError",
+      "input_after": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_before": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0086",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        2,
+        3
+      ]
+    },
+    {
+      "bounds": {
+        "max": -2.0,
+        "min": 3.0
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float64",
+      "error_code": "inverted_bounds",
+      "error_message": "inverted bounds: min 3.0 > max -2.0",
+      "error_type": "BoundsError",
+      "input_after": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_before": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "library": "torch",
+      "outcome": "refused",
+      "repair_id": "repair-0087",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        2,
+        3
+      ]
+    },
+    {
+      "bounds": {
+        "max": -1.0,
+        "min": 2.0
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float32",
+      "error_code": "inverted_bounds",
+      "error_message": "inverted bounds: min 2.0 > max -1.0",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0088",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": -1.0,
+        "min": 2.0
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float32",
+      "error_code": "inverted_bounds",
+      "error_message": "inverted bounds: min 2.0 > max -1.0",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "torch",
+      "outcome": "refused",
+      "repair_id": "repair-0089",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": -2.0,
+        "min": 3.0
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float32",
+      "error_code": "inverted_bounds",
+      "error_message": "inverted bounds: min 3.0 > max -2.0",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0090",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": -2.0,
+        "min": 3.0
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float32",
+      "error_code": "inverted_bounds",
+      "error_message": "inverted bounds: min 3.0 > max -2.0",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "torch",
+      "outcome": "refused",
+      "repair_id": "repair-0091",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": -2,
+        "min": 4
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "int32",
+      "error_code": "inverted_bounds",
+      "error_message": "inverted bounds: min 4 > max -2",
+      "error_type": "BoundsError",
+      "input_after": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "input_before": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0092",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": -2,
+        "min": 4
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "int32",
+      "error_code": "inverted_bounds",
+      "error_message": "inverted bounds: min 4 > max -2",
+      "error_type": "BoundsError",
+      "input_after": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "input_before": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "library": "torch",
+      "outcome": "refused",
+      "repair_id": "repair-0093",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 2,
+        "min": 8
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "int32",
+      "error_code": "inverted_bounds",
+      "error_message": "inverted bounds: min 8 > max 2",
+      "error_type": "BoundsError",
+      "input_after": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "input_before": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0094",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 2,
+        "min": 8
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "int32",
+      "error_code": "inverted_bounds",
+      "error_message": "inverted bounds: min 8 > max 2",
+      "error_type": "BoundsError",
+      "input_after": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "input_before": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "library": "torch",
+      "outcome": "refused",
+      "repair_id": "repair-0095",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 2.0,
+        "min": "NaN"
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float64",
+      "error_code": "nan_bound",
+      "error_message": "min bound is NaN",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0096",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 2.0,
+        "min": "NaN"
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float64",
+      "error_code": "nan_bound",
+      "error_message": "min bound is NaN",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "torch",
+      "outcome": "refused",
+      "repair_id": "repair-0097",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": "NaN",
+        "min": -1.0
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float64",
+      "error_code": "nan_bound",
+      "error_message": "max bound is NaN",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0098",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": "NaN",
+        "min": -1.0
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float64",
+      "error_code": "nan_bound",
+      "error_message": "max bound is NaN",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "torch",
+      "outcome": "refused",
+      "repair_id": "repair-0099",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": "NaN",
+        "min": "NaN"
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float64",
+      "error_code": "nan_bound",
+      "error_message": "min and max bound is NaN",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0100",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": "NaN",
+        "min": "NaN"
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float64",
+      "error_code": "nan_bound",
+      "error_message": "min and max bound is NaN",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "torch",
+      "outcome": "refused",
+      "repair_id": "repair-0101",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 2.0,
+        "min": "NaN"
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float64",
+      "error_code": "nan_bound",
+      "error_message": "min bound is NaN",
+      "error_type": "BoundsError",
+      "input_after": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_before": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0102",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        2,
+        3
+      ]
+    },
+    {
+      "bounds": {
+        "max": 2.0,
+        "min": "NaN"
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float64",
+      "error_code": "nan_bound",
+      "error_message": "min bound is NaN",
+      "error_type": "BoundsError",
+      "input_after": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_before": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "library": "torch",
+      "outcome": "refused",
+      "repair_id": "repair-0103",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        2,
+        3
+      ]
+    },
+    {
+      "bounds": {
+        "max": "NaN",
+        "min": -1.0
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float64",
+      "error_code": "nan_bound",
+      "error_message": "max bound is NaN",
+      "error_type": "BoundsError",
+      "input_after": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_before": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0104",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        2,
+        3
+      ]
+    },
+    {
+      "bounds": {
+        "max": "NaN",
+        "min": -1.0
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float64",
+      "error_code": "nan_bound",
+      "error_message": "max bound is NaN",
+      "error_type": "BoundsError",
+      "input_after": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_before": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "library": "torch",
+      "outcome": "refused",
+      "repair_id": "repair-0105",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        2,
+        3
+      ]
+    },
+    {
+      "bounds": {
+        "max": "NaN",
+        "min": "NaN"
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float64",
+      "error_code": "nan_bound",
+      "error_message": "min and max bound is NaN",
+      "error_type": "BoundsError",
+      "input_after": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_before": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0106",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        2,
+        3
+      ]
+    },
+    {
+      "bounds": {
+        "max": "NaN",
+        "min": "NaN"
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float64",
+      "error_code": "nan_bound",
+      "error_message": "min and max bound is NaN",
+      "error_type": "BoundsError",
+      "input_after": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_before": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "library": "torch",
+      "outcome": "refused",
+      "repair_id": "repair-0107",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        2,
+        3
+      ]
+    },
+    {
+      "bounds": {
+        "max": 2.0,
+        "min": "NaN"
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float32",
+      "error_code": "nan_bound",
+      "error_message": "min bound is NaN",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0108",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 2.0,
+        "min": "NaN"
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float32",
+      "error_code": "nan_bound",
+      "error_message": "min bound is NaN",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "torch",
+      "outcome": "refused",
+      "repair_id": "repair-0109",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": "NaN",
+        "min": -1.0
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float32",
+      "error_code": "nan_bound",
+      "error_message": "max bound is NaN",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0110",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": "NaN",
+        "min": -1.0
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float32",
+      "error_code": "nan_bound",
+      "error_message": "max bound is NaN",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "torch",
+      "outcome": "refused",
+      "repair_id": "repair-0111",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": "NaN",
+        "min": "NaN"
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float32",
+      "error_code": "nan_bound",
+      "error_message": "min and max bound is NaN",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0112",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": "NaN",
+        "min": "NaN"
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float32",
+      "error_code": "nan_bound",
+      "error_message": "min and max bound is NaN",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "torch",
+      "outcome": "refused",
+      "repair_id": "repair-0113",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 2.0,
+        "min": "NaN"
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float32",
+      "error_code": "nan_bound",
+      "error_message": "min bound is NaN",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_before": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0114",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        5
+      ]
+    },
+    {
+      "bounds": {
+        "max": 2.0,
+        "min": "NaN"
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float32",
+      "error_code": "nan_bound",
+      "error_message": "min bound is NaN",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_before": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "library": "torch",
+      "outcome": "refused",
+      "repair_id": "repair-0115",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        5
+      ]
+    },
+    {
+      "bounds": {
+        "max": "NaN",
+        "min": -1.0
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float32",
+      "error_code": "nan_bound",
+      "error_message": "max bound is NaN",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_before": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0116",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        5
+      ]
+    },
+    {
+      "bounds": {
+        "max": "NaN",
+        "min": -1.0
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float32",
+      "error_code": "nan_bound",
+      "error_message": "max bound is NaN",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_before": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "library": "torch",
+      "outcome": "refused",
+      "repair_id": "repair-0117",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        5
+      ]
+    },
+    {
+      "bounds": {
+        "max": "NaN",
+        "min": "NaN"
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float32",
+      "error_code": "nan_bound",
+      "error_message": "min and max bound is NaN",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_before": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0118",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        5
+      ]
+    },
+    {
+      "bounds": {
+        "max": "NaN",
+        "min": "NaN"
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float32",
+      "error_code": "nan_bound",
+      "error_message": "min and max bound is NaN",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_before": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -2.0,
+        "NaN",
+        0.5,
+        "Infinity",
+        "-Infinity"
+      ],
+      "library": "torch",
+      "outcome": "refused",
+      "repair_id": "repair-0119",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        5
+      ]
+    },
+    {
+      "bounds": {
+        "max": 2.0,
+        "min": "-Infinity"
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float64",
+      "error_code": "non_finite_bound",
+      "error_message": "min bound is not finite",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0120",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 2.0,
+        "min": "-Infinity"
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float64",
+      "error_code": "non_finite_bound",
+      "error_message": "min bound is not finite",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "torch",
+      "outcome": "refused",
+      "repair_id": "repair-0121",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": "Infinity",
+        "min": 0.0
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float64",
+      "error_code": "non_finite_bound",
+      "error_message": "max bound is not finite",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0122",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": "Infinity",
+        "min": 0.0
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float64",
+      "error_code": "non_finite_bound",
+      "error_message": "max bound is not finite",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "torch",
+      "outcome": "refused",
+      "repair_id": "repair-0123",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 2.0,
+        "min": "-Infinity"
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float32",
+      "error_code": "non_finite_bound",
+      "error_message": "min bound is not finite",
+      "error_type": "BoundsError",
+      "input_after": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_before": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0124",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        2,
+        3
+      ]
+    },
+    {
+      "bounds": {
+        "max": 2.0,
+        "min": "-Infinity"
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float32",
+      "error_code": "non_finite_bound",
+      "error_message": "min bound is not finite",
+      "error_type": "BoundsError",
+      "input_after": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_before": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "library": "torch",
+      "outcome": "refused",
+      "repair_id": "repair-0125",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        2,
+        3
+      ]
+    },
+    {
+      "bounds": {
+        "max": "Infinity",
+        "min": 0.0
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float32",
+      "error_code": "non_finite_bound",
+      "error_message": "max bound is not finite",
+      "error_type": "BoundsError",
+      "input_after": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_before": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0126",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        2,
+        3
+      ]
+    },
+    {
+      "bounds": {
+        "max": "Infinity",
+        "min": 0.0
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float32",
+      "error_code": "non_finite_bound",
+      "error_message": "max bound is not finite",
+      "error_type": "BoundsError",
+      "input_after": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_before": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "library": "torch",
+      "outcome": "refused",
+      "repair_id": "repair-0127",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        2,
+        3
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1e+40,
+        "min": -1e+40
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float32",
+      "error_code": "out_of_dtype_range",
+      "error_message": "bound min -1e+40 is outside dtype float32 finite range",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0128",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1e+40,
+        "min": -1e+40
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float32",
+      "error_code": "out_of_dtype_range",
+      "error_message": "bound min -1e+40 is outside dtype float32 finite range",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "torch",
+      "outcome": "refused",
+      "repair_id": "repair-0129",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1e+40,
+        "min": -1e+40
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float32",
+      "error_code": "out_of_dtype_range",
+      "error_message": "bound min -1e+40 is outside dtype float32 finite range",
+      "error_type": "BoundsError",
+      "input_after": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_before": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0130",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        2,
+        3
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1e+40,
+        "min": -1e+40
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float32",
+      "error_code": "out_of_dtype_range",
+      "error_message": "bound min -1e+40 is outside dtype float32 finite range",
+      "error_type": "BoundsError",
+      "input_after": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_before": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        [
+          -2.0,
+          "NaN",
+          4.0
+        ],
+        [
+          "Infinity",
+          "-Infinity",
+          0.5
+        ]
+      ],
+      "library": "torch",
+      "outcome": "refused",
+      "repair_id": "repair-0131",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        2,
+        3
+      ]
+    },
+    {
+      "bounds": {
+        "max": 100000000000000000000,
+        "min": -100000000000000000000
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "int32",
+      "error_code": "out_of_dtype_range",
+      "error_message": "bound min -100000000000000000000 is outside dtype int32 range",
+      "error_type": "BoundsError",
+      "input_after": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "input_before": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0132",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 100000000000000000000,
+        "min": -100000000000000000000
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "int32",
+      "error_code": "out_of_dtype_range",
+      "error_message": "bound min -100000000000000000000 is outside dtype int32 range",
+      "error_type": "BoundsError",
+      "input_after": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "input_before": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "library": "torch",
+      "outcome": "refused",
+      "repair_id": "repair-0133",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 2.0,
+        "min": "1.0"
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float64",
+      "error_code": "invalid_bound_type",
+      "error_message": "bound min is not a real numeric scalar (str)",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0134",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 2.0,
+        "min": true
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float64",
+      "error_code": "invalid_bound_type",
+      "error_message": "bound min is not a real numeric scalar (bool)",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0135",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 2.0,
+        "min": {
+          "imag": 2.0,
+          "real": 1.0
+        }
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float64",
+      "error_code": "invalid_bound_type",
+      "error_message": "bound min is not a real numeric scalar (complex)",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0136",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 2.0,
+        "min": null
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float64",
+      "error_code": "missing_bound",
+      "error_message": "both min and max bounds are required",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0137",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": null,
+        "min": 0.0
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float64",
+      "error_code": "missing_bound",
+      "error_message": "both min and max bounds are required",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0138",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": null,
+        "min": null
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float64",
+      "error_code": "missing_bound",
+      "error_message": "both min and max bounds are required",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0139",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 3.0,
+        "min": 1.5
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "int32",
+      "error_code": "incompatible_bound_dtype",
+      "error_message": "bound min must be integral for dtype int32",
+      "error_type": "BoundsError",
+      "input_after": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "input_before": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "input_kind": "numpy_ndarray",
+      "input_values": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0140",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 2.0,
+        "min": "1.0"
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float64",
+      "error_code": "invalid_bound_type",
+      "error_message": "bound min is not a real numeric scalar (str)",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "torch",
+      "outcome": "refused",
+      "repair_id": "repair-0141",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 2.0,
+        "min": true
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float64",
+      "error_code": "invalid_bound_type",
+      "error_message": "bound min is not a real numeric scalar (bool)",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "torch",
+      "outcome": "refused",
+      "repair_id": "repair-0142",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 2.0,
+        "min": {
+          "imag": 2.0,
+          "real": 1.0
+        }
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float64",
+      "error_code": "invalid_bound_type",
+      "error_message": "bound min is not a real numeric scalar (complex)",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "torch",
+      "outcome": "refused",
+      "repair_id": "repair-0143",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 2.0,
+        "min": null
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float64",
+      "error_code": "missing_bound",
+      "error_message": "both min and max bounds are required",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "torch",
+      "outcome": "refused",
+      "repair_id": "repair-0144",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": null,
+        "min": 0.0
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float64",
+      "error_code": "missing_bound",
+      "error_message": "both min and max bounds are required",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "torch",
+      "outcome": "refused",
+      "repair_id": "repair-0145",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": null,
+        "min": null
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "float64",
+      "error_code": "missing_bound",
+      "error_message": "both min and max bounds are required",
+      "error_type": "BoundsError",
+      "input_after": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_before": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -2.0,
+        0.0,
+        0.5,
+        4.0
+      ],
+      "library": "torch",
+      "outcome": "refused",
+      "repair_id": "repair-0146",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 3.0,
+        "min": 1.5
+      },
+      "case_kind": "invalid_bounds",
+      "dtype": "int32",
+      "error_code": "incompatible_bound_dtype",
+      "error_message": "bound min must be integral for dtype int32",
+      "error_type": "BoundsError",
+      "input_after": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "input_before": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "input_kind": "torch_tensor",
+      "input_values": [
+        -5,
+        0,
+        3,
+        10
+      ],
+      "library": "torch",
+      "outcome": "refused",
+      "repair_id": "repair-0147",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        4
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": -1.0
+      },
+      "case_kind": "unsupported_input",
+      "dtype": "float64",
+      "error_code": "unsupported_input",
+      "error_message": "safe_clip supports numpy.ndarray and torch.Tensor, got list",
+      "error_type": "BoundsError",
+      "input_after": [
+        -1.0,
+        2.0
+      ],
+      "input_before": [
+        -1.0,
+        2.0
+      ],
+      "input_kind": "python_list",
+      "input_values": [
+        -1.0,
+        2.0
+      ],
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0148",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        2
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": -1.0
+      },
+      "case_kind": "unsupported_input",
+      "dtype": "float64",
+      "error_code": "unsupported_input",
+      "error_message": "safe_clip supports numpy.ndarray and torch.Tensor, got tuple",
+      "error_type": "BoundsError",
+      "input_after": [
+        -1.0,
+        2.0
+      ],
+      "input_before": [
+        -1.0,
+        2.0
+      ],
+      "input_kind": "python_tuple",
+      "input_values": [
+        -1.0,
+        2.0
+      ],
+      "library": "torch",
+      "outcome": "refused",
+      "repair_id": "repair-0149",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        2
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": -1.0
+      },
+      "case_kind": "unsupported_input",
+      "dtype": "float64",
+      "error_code": "unsupported_input",
+      "error_message": "safe_clip supports numpy.ndarray and torch.Tensor, got float",
+      "error_type": "BoundsError",
+      "input_after": 3.0,
+      "input_before": 3.0,
+      "input_kind": "python_scalar",
+      "input_values": 3.0,
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0150",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": []
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": -1.0
+      },
+      "case_kind": "unsupported_input",
+      "dtype": "float64",
+      "error_code": "unsupported_shape",
+      "error_message": "safe_clip supports 1D/2D arrays, got ndim=3",
+      "error_type": "BoundsError",
+      "input_after": [
+        [
+          [
+            -1.0,
+            2.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ]
+      ],
+      "input_before": [
+        [
+          [
+            -1.0,
+            2.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ]
+      ],
+      "input_kind": "numpy_3d",
+      "input_values": [
+        [
+          [
+            -1.0,
+            2.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ]
+      ],
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0151",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": -1.0
+      },
+      "case_kind": "unsupported_input",
+      "dtype": "float32",
+      "error_code": "unsupported_shape",
+      "error_message": "safe_clip supports 1D/2D tensors, got ndim=3",
+      "error_type": "BoundsError",
+      "input_after": [
+        [
+          [
+            -1.0,
+            2.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ]
+      ],
+      "input_before": [
+        [
+          [
+            -1.0,
+            2.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ]
+      ],
+      "input_kind": "torch_3d",
+      "input_values": [
+        [
+          [
+            -1.0,
+            2.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ]
+      ],
+      "library": "torch",
+      "outcome": "refused",
+      "repair_id": "repair-0152",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": -1.0
+      },
+      "case_kind": "unsupported_input",
+      "dtype": "complex64",
+      "error_code": "unsupported_dtype",
+      "error_message": "safe_clip does not support NumPy dtype complex64",
+      "error_type": "BoundsError",
+      "input_after": [
+        {
+          "imag": 2.0,
+          "real": 1.0
+        },
+        {
+          "imag": 0.0,
+          "real": 3.0
+        }
+      ],
+      "input_before": [
+        {
+          "imag": 2.0,
+          "real": 1.0
+        },
+        {
+          "imag": 0.0,
+          "real": 3.0
+        }
+      ],
+      "input_kind": "numpy_complex",
+      "input_values": [
+        {
+          "imag": 2.0,
+          "real": 1.0
+        },
+        {
+          "imag": 0.0,
+          "real": 3.0
+        }
+      ],
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0153",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        2
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": -1.0
+      },
+      "case_kind": "unsupported_input",
+      "dtype": "complex64",
+      "error_code": "unsupported_dtype",
+      "error_message": "safe_clip does not support torch dtype torch.complex64",
+      "error_type": "BoundsError",
+      "input_after": [
+        {
+          "imag": 2.0,
+          "real": 1.0
+        },
+        {
+          "imag": 0.0,
+          "real": 3.0
+        }
+      ],
+      "input_before": [
+        {
+          "imag": 2.0,
+          "real": 1.0
+        },
+        {
+          "imag": 0.0,
+          "real": 3.0
+        }
+      ],
+      "input_kind": "torch_complex",
+      "input_values": [
+        {
+          "imag": 2.0,
+          "real": 1.0
+        },
+        {
+          "imag": 0.0,
+          "real": 3.0
+        }
+      ],
+      "library": "torch",
+      "outcome": "refused",
+      "repair_id": "repair-0154",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        2
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": -1.0
+      },
+      "case_kind": "unsupported_input",
+      "dtype": "bool",
+      "error_code": "unsupported_dtype",
+      "error_message": "safe_clip does not support NumPy dtype bool",
+      "error_type": "BoundsError",
+      "input_after": [
+        true,
+        false
+      ],
+      "input_before": [
+        true,
+        false
+      ],
+      "input_kind": "numpy_bool",
+      "input_values": [
+        true,
+        false
+      ],
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0155",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        2
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": -1.0
+      },
+      "case_kind": "unsupported_input",
+      "dtype": "bool",
+      "error_code": "unsupported_dtype",
+      "error_message": "safe_clip does not support torch dtype torch.bool",
+      "error_type": "BoundsError",
+      "input_after": [
+        true,
+        false
+      ],
+      "input_before": [
+        true,
+        false
+      ],
+      "input_kind": "torch_bool",
+      "input_values": [
+        true,
+        false
+      ],
+      "library": "torch",
+      "outcome": "refused",
+      "repair_id": "repair-0156",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        2
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": -1.0
+      },
+      "case_kind": "unsupported_input",
+      "dtype": "object",
+      "error_code": "unsupported_dtype",
+      "error_message": "safe_clip does not support NumPy dtype object",
+      "error_type": "BoundsError",
+      "input_after": [
+        "a",
+        "b"
+      ],
+      "input_before": [
+        "a",
+        "b"
+      ],
+      "input_kind": "numpy_object",
+      "input_values": [
+        "a",
+        "b"
+      ],
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0157",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        2
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": -1.0
+      },
+      "case_kind": "unsupported_input",
+      "dtype": "str",
+      "error_code": "unsupported_dtype",
+      "error_message": "safe_clip does not support NumPy dtype <U1",
+      "error_type": "BoundsError",
+      "input_after": [
+        "a",
+        "b"
+      ],
+      "input_before": [
+        "a",
+        "b"
+      ],
+      "input_kind": "numpy_string",
+      "input_values": [
+        "a",
+        "b"
+      ],
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0158",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        2
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": -1.0
+      },
+      "case_kind": "unsupported_input",
+      "dtype": "float64",
+      "error_code": "unsupported_shape",
+      "error_message": "safe_clip does not accept empty arrays",
+      "error_type": "BoundsError",
+      "input_after": [],
+      "input_before": [],
+      "input_kind": "numpy_empty",
+      "input_values": [],
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0159",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        0
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": -1.0
+      },
+      "case_kind": "unsupported_input",
+      "dtype": "float32",
+      "error_code": "unsupported_shape",
+      "error_message": "safe_clip does not accept empty tensors",
+      "error_type": "BoundsError",
+      "input_after": [],
+      "input_before": [],
+      "input_kind": "torch_empty",
+      "input_values": [],
+      "library": "torch",
+      "outcome": "refused",
+      "repair_id": "repair-0160",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": [
+        0
+      ]
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": -1.0
+      },
+      "case_kind": "unsupported_input",
+      "dtype": "float64",
+      "error_code": "unsupported_shape",
+      "error_message": "safe_clip supports 1D/2D arrays, got ndim=0",
+      "error_type": "BoundsError",
+      "input_after": 3.0,
+      "input_before": 3.0,
+      "input_kind": "numpy_scalar",
+      "input_values": 3.0,
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0161",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": []
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": -1.0
+      },
+      "case_kind": "unsupported_input",
+      "dtype": "float32",
+      "error_code": "unsupported_shape",
+      "error_message": "safe_clip supports 1D/2D tensors, got ndim=0",
+      "error_type": "BoundsError",
+      "input_after": 3.0,
+      "input_before": 3.0,
+      "input_kind": "torch_scalar",
+      "input_values": 3.0,
+      "library": "torch",
+      "outcome": "refused",
+      "repair_id": "repair-0162",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": []
+    },
+    {
+      "bounds": {
+        "max": 1.0,
+        "min": -1.0
+      },
+      "case_kind": "unsupported_input",
+      "dtype": "float64",
+      "error_code": "unsupported_input",
+      "error_message": "safe_clip supports numpy.ndarray and torch.Tensor, got NoneType",
+      "error_type": "BoundsError",
+      "input_after": null,
+      "input_before": null,
+      "input_kind": "python_none",
+      "input_values": null,
+      "library": "numpy",
+      "outcome": "refused",
+      "repair_id": "repair-0163",
+      "returned_dtype": null,
+      "returned_shape": null,
+      "returned_values": null,
+      "shape": []
+    }
+  ],
+  "schema": "clipbounds.repairs/v1",
+  "scope": "safe_clip_valid_controls_and_invalid_unsupported_refusals",
+  "torch_version": "2.9.1+cpu"
+}
